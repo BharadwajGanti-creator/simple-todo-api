@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="SimpleTodoApi.csproj" />
+  <Project Path="SimpleTodoApi.tests/SimpleTodoApi.tests.csproj" />
+</Solution>
